@@ -4,4 +4,5 @@
 *.json~
 
 .DS_Store
-**/tmp
+
+05-example-web-application/api-golang/go-workspace/
